@@ -1,0 +1,5 @@
+FCFS: T=15.25, W=8.75
+SJF: T=14.25, W=7.75
+Priority: T=14.25, W=7.75
+RR: T=20.0, W=13.5
+Starvation Order: P_Blocker, P_High1, P_High2, P_High3, P_Low
